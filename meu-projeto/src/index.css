@@ -1,0 +1,25 @@
+*{
+
+  margin: 0;
+  padding: 0;
+ 
+
+
+
+}
+
+body{
+
+  background-image: url("./assets/grass.png");
+  background-repeat: repeat;
+  background-size:cover ;
+
+
+}
+
+
+
+
+
+
+

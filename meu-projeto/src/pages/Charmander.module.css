@@ -1,0 +1,17 @@
+.img{
+    height: 300px;
+}
+
+.leitura{
+    background-color: bisque;
+    border: 1px solid black;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.titulo{
+    margin: 10px 0px;
+    text-decoration: underline;
+   
+}

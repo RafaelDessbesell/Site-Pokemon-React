@@ -1,0 +1,41 @@
+.Menu{
+    display: flex;
+    
+}
+
+.Link{
+    color: blue;
+    margin: 20px 5px;
+    text-decoration: none;
+}
+
+.Link:hover{
+
+    color:chartreuse;
+    font-size: 23px;
+    
+
+}
+
+nav{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+.bloco{
+
+    background-color: antiquewhite;
+    border: 1px solid black;
+    padding: 5px 10px;
+    max-width: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    height: 100px;
+    border-radius: 10px;
+
+}
