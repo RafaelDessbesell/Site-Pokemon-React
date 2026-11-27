@@ -1,6 +1,6 @@
 
 import './App.css';
-import Rodape from './components/Rodape';
+import Rodape from './components/Rodape.js'
 
 
 import NavBar from './components/NavBar.js'
@@ -11,6 +11,7 @@ import pikachuImg from './assets/pikachu.png'
 import SquirtlePage from './pages/Squirtle.js'
 import squirtleImg from './assets/squirtle.png'
 import CharmanderPage from './pages/Charmander.js'
+import BulbasaurPage from './pages/Bulbasaur.js'
 
 
 
@@ -31,6 +32,7 @@ function App() {
         <Route path='/' element={<Home/>}></Route>
         <Route path="/SquirtlePage" element={<SquirtlePage imagem={squirtleImg}/>}></Route>
         <Route path="/CharmanderPage" element={<CharmanderPage></CharmanderPage>}></Route>
+        <Route path="/Bulbasaur" element={<BulbasaurPage></BulbasaurPage>}></Route>
       </Routes>
     </main>
    

@@ -19,6 +19,9 @@
             <div>
                 <Link to='/CharmanderPage'className={styles.Link}>Charmander</Link>
             </div>
+            <div>
+                <Link to ='/Bulbasaur'className={styles.Link}>Bulbasaur</Link>
+            </div>
         </nav>
     );
  }
